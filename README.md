@@ -1,11 +1,13 @@
 # ERP case studies
 
-**Mohammed Jawoad · ERP Implementation Lead & Functional Consultant**  
-[Portfolio](https://mohammedjawoad.me/) · [CV (PDF)](https://mohammedjawoad.me/Mohammed-Jawoad-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad) · [GitHub](https://github.com/mohammedjawoad-sketch) · [Email](mailto:mohammedjawoad@gmail.com)
+**Mohammed Jawoad · ERP Implementation Lead & Senior SAP Business One Functional Consultant**  
+[Portfolio](https://mohammedjawoad.me/) · [ERP leadership CV](https://mohammedjawoad.me/Mohammed-Jawoad-ERP-Lead-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad) · [GitHub](https://github.com/mohammedjawoad-sketch) · [Email](mailto:mohammedjawoad@gmail.com)
 
 I designed and built seven applications around **SAP Business One on SAP HANA** at Al-Rafidain Group. As SAP Business One Lead and Systems Administration Manager, I worked with finance and operations teams to define how transactions should be approved, posted and checked. I also managed the on-premises systems that supported these workflows.
 
-These case studies cover business requirements, integration decisions and results. The application source code and company data remain private.
+I led the functional and technical teams through requirements workshops, fit-gap analysis, system configuration, user acceptance testing and cutover. Before handover, I verified migrated data, reconciled opening balances and made the final readiness decision.
+
+For a quick review, start with [month-end reporting](#group-finance-manager-portal), [procure-to-pay controls](#ap-payment-approval-portal) or [fleet accounting](#finance-posting-portal). The application source code and company data remain private.
 
 ## Applications
 
@@ -25,7 +27,7 @@ These case studies cover business requirements, integration decisions and result
 
 **For** the group finance manager
 
-I built an Arabic-first portal so the group finance manager could review trial balances, statements of financial position, income statements and daily sales across seven companies in IQD and USD.
+Finance needed to review multiple companies in two currencies and verify the figures against approved statements. I built an Arabic-first portal so the group finance manager could review trial balances, statements of financial position, income statements and daily sales across seven companies in IQD and USD.
 
 ![Seven SAP Business One companies, SAP HANA, a consolidation API and the finance manager portal](diagrams/group-finance-manager-portal.svg)
 
@@ -55,7 +57,7 @@ I supported cashier operations using SAP Customer Checkout Manager and POS termi
 
 **For** the pharmaceutical company
 
-The finance team submits payment requests against open SAP AP invoices, and the finance manager approves or rejects them on mobile, with push notifications. Staff can install the web app on their phones.
+I replaced the paper approval process with a mobile workflow. The finance team submits payment requests against open SAP AP invoices, and the finance manager approves or rejects them on mobile, with push notifications. Staff can install the web app on their phones.
 
 ![Open AP invoices in SAP, a payment request, approval on mobile and the SAP outgoing payment](diagrams/ap-payment-approval-portal.svg)
 
@@ -102,11 +104,11 @@ Drivers submit accident memos, managers approve them, and each memo is stored in
 
 **For** the sales team
 
-Sales and invoice reporting on SAP Business One data, with Crystal Reports, Excel and PDF export.
+I built a portal that lets sales staff filter SAP Business One transactions and export reports in PDF or Excel. Role-based permissions control who can see each report.
 
 **Results**
 
-- Sales and invoice reports with Crystal Reports, Excel and PDF export, and role-based permissions
+- Sales staff can run Crystal Reports directly from the portal.
 
 **Technology** · SAP Service Layer, SAP API Gateway, Crystal Reports, Node.js, React
 
@@ -114,7 +116,7 @@ Sales and invoice reporting on SAP Business One data, with Crystal Reports, Exce
 
 **For** the pharmaceutical company
 
-An Arabic-first workspace that brings planning and production, batch tracing, finance, approvals, inventory and executive views into one place, with smart notifications.
+I built an Arabic-first workspace where production teams can trace batches and review inventory alongside planning, finance and approvals.
 
 ![Planning and production, batch tracing and inventory, finance and approvals, and smart notifications](diagrams/smart-enterprise-workspace.svg)
 
