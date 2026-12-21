@@ -1,24 +1,18 @@
 # ERP case studies
 
-Seven applications I designed and built for a multi-company group in Baghdad running SAP Business One on HANA across pharmaceuticals, airport transport, car rental and family entertainment.
+**Mohammed Jawoad · ERP Implementation Lead & Functional Consultant**  
+[Portfolio](https://mohammedjawoad.me/) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad) · [GitHub](https://github.com/mohammedjawoad-sketch) · [Email](mailto:mohammedjawoad@gmail.com)
 
-The source code belongs to the group and is not published here. This repository documents what each application does, how it connects to SAP, and what it changed.
+I designed and built seven applications around **SAP Business One on SAP HANA** at Al-Rafidain Group. As SAP Business One Lead and Systems Administration Manager, I worked with finance and operations teams to define how transactions should be approved, posted and checked. I also managed the on-premises systems that supported these workflows.
 
-**Mohammed Jawoad**, SAP consultant, full-stack developer, system administrator and IT consultant
-[Website](https://mohammedjawoad.me) | [LinkedIn](https://www.linkedin.com/in/mohammed-jawoad-219a75159) | mohammedjawoad@gmail.com
+These case studies cover business requirements, integration decisions and results. The application source code and company data remain private.
 
-## At a glance
-
-- 8+ years in IT and ERP
-- 7 SAP-integrated applications built
-- 7 companies consolidated into one portal for the finance manager
-- 54 financial reports automated on SAP HANA
-- 23 of 23 closed-month checks matched to the cent
+## Applications
 
 | Application | For | What it does | Built with |
 | --- | --- | --- | --- |
-| [Group Finance Manager Portal](#group-finance-manager-portal) | Group finance, seven companies | Consolidated statements and daily sales in IQD and USD | SAP HANA, Node.js, Express, React, TypeScript |
-| [Operations and Finance Monitoring Platform](#operations-and-finance-monitoring-platform) | Airport transport company | 20 role-based workspaces in place of 27 legacy reports | SAP Service Layer, SAP Customer Checkout, B1if, PostgreSQL, React |
+| [Group Finance Manager Portal](#group-finance-manager-portal) | Group finance, seven companies | Group financial reporting and daily sales in IQD and USD | SAP HANA, Node.js, Express, React, TypeScript |
+| [Operations and Finance Monitoring Platform](#operations-and-finance-monitoring-platform) | Cashier and POS operations | 20 role-based workspaces in place of 27 legacy reports | SAP Service Layer, SAP Customer Checkout, B1if, PostgreSQL, React |
 | [AP Payment Approval Portal](#ap-payment-approval-portal) | Pharmaceutical company | Supplier payment approval on mobile, traced to SAP payments | SAP Service Layer, Node.js, React (PWA), SQL Server, Web Push |
 | [Finance Posting Portal](#finance-posting-portal) | Car rental company | Journal entries, payments, transfers and commissions posted to SAP | SAP Service Layer, Hono, tRPC, React, SQL Server |
 | [Vehicle Accident Memo Workflow](#vehicle-accident-memo-workflow) | Fleet team | Drivers submit accident memos, managers approve, and each memo is stored with its SAP attachments | SAP Service Layer, SAP API Gateway, Node.js, React |
@@ -29,24 +23,24 @@ The source code belongs to the group and is not published here. This repository 
 
 ## Group Finance Manager Portal
 
-**For:** group finance, across seven SAP Business One companies
+**For** the group finance manager
 
-Group finance needed one consolidated view across seven companies and two currencies. The portal brings trial balance, financial position, income statement and daily sales for all seven companies together in IQD and USD, in an Arabic-first interface for the group finance manager.
+I built an Arabic-first portal so the group finance manager could review trial balances, statements of financial position, income statements and daily sales across seven companies in IQD and USD.
 
 ![Seven SAP Business One companies, SAP HANA, a consolidation API and the finance manager portal](diagrams/group-finance-manager-portal.svg)
 
 **Results**
 
 - 54 financial reports automated on SAP HANA
-- 23 of 23 validation checks matched finance's closed-month statements to the cent
+- All 23 validation checks matched the approved month-end statements
 
-**Built with:** SAP HANA, Node.js, Express, React, TypeScript
+**Technology** · SAP HANA, Node.js, Express, React, TypeScript
 
 ## Operations and Finance Monitoring Platform
 
-**For:** the airport transport company
+**For** Al-Mosafer’s cashier operations and finance teams
 
-Replaced 27 legacy reports with 20 role-based workspaces in Arabic and English, fed by SAP Business One and SAP Customer Checkout.
+I supported cashier operations using SAP Customer Checkout Manager and POS terminals integrated with SAP Business One. I brought checkout and ERP data together so finance and operations could review sales in Arabic or English.
 
 ![SAP Business One and Customer Checkout, Service Layer and B1if, PostgreSQL and 20 role-based workspaces](diagrams/operations-finance-monitoring.svg)
 
@@ -55,13 +49,13 @@ Replaced 27 legacy reports with 20 role-based workspaces in Arabic and English, 
 - 20 role-based workspaces in place of 27 legacy reports
 - 10 access roles, audit-logged evidence exports and certificate-validated connections
 
-**Built with:** SAP Service Layer, SAP Customer Checkout, B1if, PostgreSQL, React
+**Technology** · SAP Service Layer, SAP Customer Checkout, B1if, PostgreSQL, React
 
 ## AP Payment Approval Portal
 
-**For:** the pharmaceutical company
+**For** the pharmaceutical company
 
-The finance team submits payment requests against open SAP AP invoices, and the finance manager approves or rejects them on mobile, with push notifications. A progressive web app, so it installs on a phone like a native app.
+The finance team submits payment requests against open SAP AP invoices, and the finance manager approves or rejects them on mobile, with push notifications. Staff can install the web app on their phones.
 
 ![Open AP invoices in SAP, a payment request, approval on mobile and the SAP outgoing payment](diagrams/ap-payment-approval-portal.svg)
 
@@ -70,13 +64,13 @@ The finance team submits payment requests against open SAP AP invoices, and the 
 - Supplier payment approval moved from paper to mobile
 - Every approved request traced through to its SAP outgoing payment, with a full audit trail
 
-**Built with:** SAP Service Layer, Node.js, React (PWA), SQL Server, Web Push
+**Technology** · SAP Service Layer, Node.js, React (PWA), SQL Server, Web Push
 
 ## Finance Posting Portal
 
-**For:** the car rental company
+**For** Europe Car’s accounting and fleet teams
 
-Posts journal entries, incoming payments (including partial and cross-branch), fund transfers and commissions to SAP, with fleet profit-center reporting.
+I delivered a complete accounting and fleet management system and integrated it with SAP Business One through the Service Layer. Accountants can post journal entries, customer payments, transfers and commissions directly to SAP, including partial payments and receipts across branches.
 
 ![The finance team, a validated draft, SAP Service Layer and the posted journal entries and payments](diagrams/finance-posting-portal.svg)
 
@@ -86,7 +80,7 @@ Posts journal entries, incoming payments (including partial and cross-branch), f
 - Recoverable drafts and role controls for finance staff
 - Fleet profit-center reporting
 
-**Built with:** SAP Service Layer, Hono, tRPC, React, SQL Server
+**Technology** · SAP Service Layer, Hono, tRPC, React, SQL Server
 
 ## Fleet and Sales Applications
 
@@ -96,7 +90,7 @@ Two applications for the fleet and sales teams.
 
 ### Vehicle Accident Memo Workflow
 
-**For:** the fleet team
+**For** the fleet team
 
 Drivers submit accident memos, managers approve them, and each memo is stored in SAP with its attachments.
 
@@ -106,7 +100,7 @@ Drivers submit accident memos, managers approve them, and each memo is stored in
 
 ### Sales and Invoice Reporting Portal
 
-**For:** the sales team
+**For** the sales team
 
 Sales and invoice reporting on SAP Business One data, with Crystal Reports, Excel and PDF export.
 
@@ -114,11 +108,11 @@ Sales and invoice reporting on SAP Business One data, with Crystal Reports, Exce
 
 - Sales and invoice reports with Crystal Reports, Excel and PDF export, and role-based permissions
 
-**Built with:** SAP Service Layer, SAP API Gateway, Crystal Reports, Node.js, React
+**Technology** · SAP Service Layer, SAP API Gateway, Crystal Reports, Node.js, React
 
 ## Smart Enterprise Workspace
 
-**For:** the pharmaceutical company
+**For** the pharmaceutical company
 
 An Arabic-first workspace that brings planning and production, batch tracing, finance, approvals, inventory and executive views into one place, with smart notifications.
 
@@ -129,12 +123,10 @@ An Arabic-first workspace that brings planning and production, batch tracing, fi
 - Planning and production connected to finance, inventory and approvals
 - Smart notifications that alert the right people when something needs action
 
-**Built with:** React, TypeScript, Vitest, Playwright, GitHub Actions
+**Technology** · React, TypeScript, Vitest, Playwright, GitHub Actions
 
 ---
 
-## Work with me
+## Contact
 
-I'm open to SAP consultant, full-stack development and system administration roles, and take on projects: SAP Business One and SAP S/4HANA implementation, full-stack applications around SAP, financial reporting and consolidation, system administration and IT consulting, plus Odoo and ERPNext. Based in Baghdad, working on-site in Iraq and remotely.
-
-See [mohammedjawoad.me](https://mohammedjawoad.me), [connect on LinkedIn](https://www.linkedin.com/in/mohammed-jawoad-219a75159) or email mohammedjawoad@gmail.com.
+Based in Baghdad, Iraq. I work in Arabic and English. See my [ERP portfolio](https://mohammedjawoad.me/) or [contact me on LinkedIn](https://www.linkedin.com/in/mohammedjawoad).
