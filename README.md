@@ -1,7 +1,7 @@
 # ERP case studies
 
 **Mohammed Jawoad · ERP Implementation Lead & Senior SAP Business One Functional Consultant**  
-[Portfolio](https://mohammedjawoad.me/) · [ERP leadership CV](https://mohammedjawoad.me/Mohammed-Jawoad-ERP-Lead-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad) · [GitHub](https://github.com/mohammedjawoad-sketch) · [Email](mailto:mohammedjawoad@gmail.com)
+[Portfolio](https://mohammedjawoad.me/) · [CV](https://mohammedjawoad.me/cv/Mohammed-Jawoad-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad) · [GitHub](https://github.com/mohammedjawoad-sketch) · [Email](mailto:mohammedjawoad@gmail.com)
 
 I designed and built seven applications around **SAP Business One on SAP HANA** at Al-Rafidain Group. As SAP Business One Lead and Systems Administration Manager, I worked with finance and operations teams to define how transactions should be approved, posted and checked. I also managed the on-premises systems that supported these workflows.
 
