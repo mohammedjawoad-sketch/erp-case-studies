@@ -4,11 +4,11 @@
 
 [Portfolio](https://mohammedjawoad.me/) · [الموقع بالعربية](https://mohammedjawoad.me/ar/) · [English CV](https://mohammedjawoad.me/cv/) · [السيرة الذاتية بالعربية](https://mohammedjawoad.me/ar/cv/) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad/) · [GitHub](https://github.com/mohammedjawoad-sketch) · [Email](mailto:mohammedjawoad@gmail.com)
 
-I led SAP Business One implementations from process design through data migration, user acceptance testing and the final go-live decision. I contributed to an SAP S/4HANA manufacturing rollout for four months. I now work as a supply chain consultant on an Oracle Fusion Cloud SCM project in oil and gas.
+I lead ERP implementations across manufacturing, distribution and finance. On SAP Business One, I led functional and technical teams from process design through migration, acceptance testing and go-live. I contributed four months as a functional consultant on an SAP S/4HANA manufacturing rollout. I now work as a supply chain consultant on an Oracle Fusion Cloud SCM project in oil and gas.
 
 **محمد جواد | استشاري أنظمة تخطيط موارد المؤسسة (ERP)**
 
-قدتُ تطبيق SAP Business One من تصميم إجراءات العمل إلى ترحيل البيانات واختبارات قبول المستخدمين واتخاذ قرار بدء التشغيل. شاركتُ أربعة أشهر في تطبيق SAP S/4HANA في قطاع التصنيع، وأعمل حالياً بصفة استشاري سلاسل الإمداد ضمن مشروع Oracle Fusion Cloud SCM في قطاع النفط والغاز.
+أقود تطبيق أنظمة ERP في التصنيع والتوزيع والمالية. قدتُ الفرق الوظيفية والتقنية في تطبيق SAP Business One من تصميم الإجراءات إلى ترحيل البيانات واختبارات القبول والتشغيل الفعلي. شاركتُ أربعة أشهر بصفة استشاري وظيفي في تطبيق SAP S/4HANA بمصنع عطور، وأعمل حالياً استشاري سلاسل الإمداد ضمن مشروع Oracle Fusion Cloud SCM في قطاع النفط والغاز.
 
 تتناول هذه المجموعة سبعة تطبيقات طوّرتُها وربطتُها بنظام SAP Business One، من تخطيط الإنتاج واعتماد الدفعات إلى التقارير المالية. [استعرض الحالات بالعربية](https://mohammedjawoad.me/ar/field-notes/).
 
@@ -18,7 +18,7 @@ I designed and built seven applications around **SAP Business One on SAP HANA**.
 
 I worked with department heads to map processes, assess gaps and write functional specifications. I led configuration, user acceptance testing and cutover. Before handover, I verified migrated data, reconciled opening balances and made the final readiness decision.
 
-For a quick review, start with [month-end reporting](#group-finance-manager-portal), [procure-to-pay controls](#ap-payment-approval-portal) or [fleet accounting](#finance-posting-portal). The application source code and company data remain private.
+For a quick review, start with [month-end reporting](#group-finance-manager-portal), [production planning](#smart-enterprise-workspace) or [cashier operations](#operations-and-finance-monitoring-platform). The application source code and company data remain private.
 
 ## Worked checks
 
@@ -31,16 +31,14 @@ For a quick review, start with [month-end reporting](#group-finance-manager-port
 | [Group Finance Manager Portal](#group-finance-manager-portal) | Group finance, seven companies | Group financial reporting and daily sales in IQD and USD | SAP HANA, Node.js, Express, React, TypeScript |
 | [Operations and Finance Monitoring Platform](#operations-and-finance-monitoring-platform) | Cashier and POS operations | 20 role-based workspaces in place of 27 legacy reports | SAP Service Layer, SAP Customer Checkout, B1if, PostgreSQL, React |
 | [AP Payment Approval Portal](#ap-payment-approval-portal) | Pharmaceutical company | Supplier payment approval on mobile, traced to SAP payments | SAP Service Layer, Node.js, React (PWA), SQL Server, Web Push |
-| [Finance Posting Portal](#finance-posting-portal) | Car rental company | Journal entries, payments, transfers and commissions posted to SAP | SAP Service Layer, Hono, tRPC, React, SQL Server |
-| [Vehicle Accident Memo Workflow](#vehicle-accident-memo-workflow) | Fleet team | Drivers submit accident memos, managers approve, and each memo is stored with its SAP attachments | SAP Service Layer, SAP API Gateway, Node.js, React |
+| [Finance Posting Portal](#finance-posting-portal) | Car rental company | Draft validation, journal entries and payments in SAP | SAP Service Layer, Hono, tRPC, React, SQL Server |
+| [Vehicle Accident Memo Workflow](#vehicle-accident-memo-workflow) | Fleet team | Incident entry and separate review by Finance | Fleet application |
 | [Sales and Invoice Reporting Portal](#sales-and-invoice-reporting-portal) | Sales team | Sales and invoice reports with Crystal Reports, Excel and PDF export | SAP Service Layer, SAP API Gateway, Crystal Reports, Node.js, React |
 | [Smart Enterprise Workspace](#smart-enterprise-workspace) | Pharmaceutical company | Planning, production, batch tracing, finance and approvals in one workspace | React, TypeScript, Vitest, Playwright, GitHub Actions |
 
 ---
 
 ## Group Finance Manager Portal
-
-**Proposed check** · Same invoice identifier in two company databases. Both survive once. Show source, amount, company and cut-off.
 
 **For** the group finance manager
 
@@ -56,9 +54,9 @@ Finance needed to review multiple companies in two currencies and verify the fig
 
 **Technology** · SAP HANA, Node.js, Express, React, TypeScript
 
-## Operations and Finance Monitoring Platform
+**Proposed check** · Same invoice identifier in two company databases. Both survive once. Show source, amount, company and cut-off.
 
-**Proposed check** · Distinguish visibility failure, unposted receipt and confirmed posting.
+## Operations and Finance Monitoring Platform
 
 **For** the passenger transport cashier operations and finance teams
 
@@ -74,9 +72,9 @@ I supported cashier operations using SAP Customer Checkout Manager and POS termi
 
 **Technology** · SAP Service Layer, SAP Customer Checkout, B1if, PostgreSQL, React
 
-## AP Payment Approval Portal
+**Proposed check** · Distinguish visibility failure, unposted receipt and confirmed posting.
 
-**Proposed check** · Keep the total constant and swap allocations. The test should fail.
+## AP Payment Approval Portal
 
 **For** the pharmaceutical company
 
@@ -92,9 +90,9 @@ I replaced the paper approval process with a mobile workflow. The finance team s
 
 **Technology** · SAP Service Layer, Node.js, React (PWA), SQL Server, Web Push
 
-## Finance Posting Portal
+**Proposed check** · Keep the total constant and swap allocations. The test should fail.
 
-**Proposed check** · One external reference with two branch allocations and an outstanding remainder. Describe supported, blocked and unresolved paths separately.
+## Finance Posting Portal
 
 **For** the rental accounting and fleet teams
 
@@ -111,28 +109,19 @@ I integrated a fleet accounting portal with SAP Business One through the Service
 
 **Technology** · SAP Service Layer, Hono, tRPC, React, SQL Server
 
+**Proposed check** · One external reference with two branch allocations and an outstanding remainder. Describe supported, blocked and unresolved paths separately.
+
 ## Fleet and Sales Applications
 
-Two applications for the fleet and sales teams.
+Fleet incident entry and sales reporting serve different teams. Each has its own review process.
 
-
-![Driver submission, manager approval, SAP attachments, and reports and exports](diagrams/fleet-and-sales-apps.svg)
+![Fleet entry and Finance review, alongside sales reporting and exports](diagrams/fleet-and-sales-apps.svg)
 
 ### Vehicle Accident Memo Workflow
 
-**Proposed check** · Missing attachment, rejected draft, resubmission and authorized viewer test.
-
-**For** the fleet team
-
-Drivers submit accident memos, managers approve them, and each memo is stored in SAP with its attachments.
-
-**Results**
-
-- Accident memos submitted by drivers and approved by managers, stored as SAP attachments
+I worked on recording vehicle incidents and a separate screen for Finance to review them. The proposed SAP Service Layer extension was still in development.
 
 ### Sales and Invoice Reporting Portal
-
-**Proposed check** · Compare one known delivery by key across roles and filters.
 
 **For** the sales team
 
@@ -144,9 +133,9 @@ I built a portal that lets sales staff filter SAP Business One transactions and 
 
 **Technology** · SAP Service Layer, SAP API Gateway, Crystal Reports, Node.js, React
 
-## Smart Enterprise Workspace
+**Proposed check** · Compare one known delivery by key across roles and filters.
 
-**Proposed check** · Holding all quantities constant, delay a confirmed receipt beyond the material requirement date.
+## Smart Enterprise Workspace
 
 **For** the pharmaceutical company
 
@@ -161,6 +150,8 @@ I built an Arabic-first workspace for planning, batch tracing, inventory and app
 - Smart notifications that alert the right people when something needs action
 
 **Technology** · React, TypeScript, Vitest, Playwright, GitHub Actions
+
+**Proposed check** · Holding all quantities constant, delay a confirmed receipt beyond the material requirement date.
 
 ---
 
