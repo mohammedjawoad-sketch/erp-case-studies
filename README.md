@@ -1,13 +1,17 @@
 # ERP case studies
 
-**Mohammed Jawoad · ERP Implementation Lead & Senior SAP Business One Functional Consultant**  
+**Mohammed Jawoad · ERP Consultant**
 [Portfolio](https://mohammedjawoad.me/) · [CV](https://mohammedjawoad.me/cv/Mohammed-Jawoad-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad) · [GitHub](https://github.com/mohammedjawoad-sketch) · [Email](mailto:mohammedjawoad@gmail.com)
 
-I designed and built seven applications around **SAP Business One on SAP HANA** at Al-Rafidain Group. As SAP Business One Lead and Systems Administration Manager, I worked with finance and operations teams to define how transactions should be approved, posted and checked. I also managed the on-premises systems that supported these workflows.
+I designed and built seven applications around **SAP Business One on SAP HANA**. As SAP Business One Lead and Systems Administration Manager, I worked with finance and operations teams to define how transactions should be approved, posted and checked. I also managed the on-premises systems that supported these workflows.
 
-I led the functional and technical teams through requirements workshops, fit-gap analysis, system configuration, user acceptance testing and cutover. Before handover, I verified migrated data, reconciled opening balances and made the final readiness decision.
+I worked with department heads to map processes, assess gaps and write functional specifications. I led configuration, user acceptance testing and cutover. Before handover, I verified migrated data, reconciled opening balances and made the final readiness decision.
 
 For a quick review, start with [month-end reporting](#group-finance-manager-portal), [procure-to-pay controls](#ap-payment-approval-portal) or [fleet accounting](#finance-posting-portal). The application source code and company data remain private.
+
+## Worked checks
+
+[Inventory](docs/inventory-reconciliation.md) · [Invoice allocation](docs/payment-acceptance.md) · [Planning](docs/planning-availability.md) · [Checkout](docs/shift-recovery.md)
 
 ## Applications
 
@@ -25,9 +29,12 @@ For a quick review, start with [month-end reporting](#group-finance-manager-port
 
 ## Group Finance Manager Portal
 
+**Proposed check** · Same invoice identifier in two company databases. Both survive once. Show source, amount, company and cut-off.
+
 **For** the group finance manager
 
-Finance needed to review multiple companies in two currencies and verify the figures against approved statements. I built an Arabic-first portal so the group finance manager could review trial balances, statements of financial position, income statements and daily sales across seven companies in IQD and USD.
+Finance needed to review multiple companies in two currencies and verify the figures against approved statements. I added navigation from reported totals to source records and reviewed company and group aging. I built an Arabic-first portal so the group finance manager could review trial balances, statements of financial position, income statements and daily sales across seven companies in IQD and USD.
+
 
 ![Seven SAP Business One companies, SAP HANA, a consolidation API and the finance manager portal](diagrams/group-finance-manager-portal.svg)
 
@@ -40,9 +47,12 @@ Finance needed to review multiple companies in two currencies and verify the fig
 
 ## Operations and Finance Monitoring Platform
 
-**For** Al-Mosafer’s cashier operations and finance teams
+**Proposed check** · Distinguish visibility failure, unposted receipt and confirmed posting.
+
+**For** the passenger transport cashier operations and finance teams
 
 I supported cashier operations using SAP Customer Checkout Manager and POS terminals integrated with SAP Business One. I brought checkout and ERP data together so finance and operations could review sales in Arabic or English.
+
 
 ![SAP Business One and Customer Checkout, Service Layer and B1if, PostgreSQL and 20 role-based workspaces](diagrams/operations-finance-monitoring.svg)
 
@@ -55,24 +65,30 @@ I supported cashier operations using SAP Customer Checkout Manager and POS termi
 
 ## AP Payment Approval Portal
 
+**Proposed check** · Keep the total constant and swap allocations. The test should fail.
+
 **For** the pharmaceutical company
 
 I replaced the paper approval process with a mobile workflow. The finance team submits payment requests against open SAP AP invoices, and the finance manager approves or rejects them on mobile, with push notifications. Staff can install the web app on their phones.
+
 
 ![Open AP invoices in SAP, a payment request, approval on mobile and the SAP outgoing payment](diagrams/ap-payment-approval-portal.svg)
 
 **Results**
 
 - Supplier payment approval moved from paper to mobile
-- Every approved request traced through to its SAP outgoing payment, with a full audit trail
+- Finance could compare approvals with posted payments, including partial applications.
 
 **Technology** · SAP Service Layer, Node.js, React (PWA), SQL Server, Web Push
 
 ## Finance Posting Portal
 
-**For** Europe Car’s accounting and fleet teams
+**Proposed check** · One external reference with two branch allocations and an outstanding remainder. Describe supported, blocked and unresolved paths separately.
 
-I delivered a complete accounting and fleet management system and integrated it with SAP Business One through the Service Layer. Accountants can post journal entries, customer payments, transfers and commissions directly to SAP, including partial payments and receipts across branches.
+**For** the rental accounting and fleet teams
+
+I integrated a fleet accounting portal with SAP Business One through the Service Layer. Accountants could validate drafts and post payments and journal entries. I also investigated a receipt spanning multiple issuing branches. The portal rejected that combination, so I referred the settlement route to Finance and kept the external payment reference central to the review.
+
 
 ![The finance team, a validated draft, SAP Service Layer and the posted journal entries and payments](diagrams/finance-posting-portal.svg)
 
@@ -88,9 +104,12 @@ I delivered a complete accounting and fleet management system and integrated it 
 
 Two applications for the fleet and sales teams.
 
+
 ![Driver submission, manager approval, SAP attachments, and reports and exports](diagrams/fleet-and-sales-apps.svg)
 
 ### Vehicle Accident Memo Workflow
+
+**Proposed check** · Missing attachment, rejected draft, resubmission and authorized viewer test.
 
 **For** the fleet team
 
@@ -101,6 +120,8 @@ Drivers submit accident memos, managers approve them, and each memo is stored in
 - Accident memos submitted by drivers and approved by managers, stored as SAP attachments
 
 ### Sales and Invoice Reporting Portal
+
+**Proposed check** · Compare one known delivery by key across roles and filters.
 
 **For** the sales team
 
@@ -114,9 +135,12 @@ I built a portal that lets sales staff filter SAP Business One transactions and 
 
 ## Smart Enterprise Workspace
 
+**Proposed check** · Holding all quantities constant, delay a confirmed receipt beyond the material requirement date.
+
 **For** the pharmaceutical company
 
-I built an Arabic-first workspace where production teams can trace batches and review inventory alongside planning, finance and approvals.
+I built an Arabic-first workspace for planning, batch tracing, inventory and approvals. A shortage view showed the plans reserving stock, the warehouse and expected purchase dates.
+
 
 ![Planning and production, batch tracing and inventory, finance and approvals, and smart notifications](diagrams/smart-enterprise-workspace.svg)
 
