@@ -1,7 +1,18 @@
 # ERP case studies
 
-**Mohammed Jawoad · ERP Consultant**
-[Portfolio](https://mohammedjawoad.me/) · [CV](https://mohammedjawoad.me/cv/Mohammed-Jawoad-CV.pdf?v=20261224) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad) · [GitHub](https://github.com/mohammedjawoad-sketch) · [Email](mailto:mohammedjawoad@gmail.com)
+**Mohammed Jawoad | ERP Consultant**
+
+[Portfolio](https://mohammedjawoad.me/) · [الموقع بالعربية](https://mohammedjawoad.me/ar/) · [English CV](https://mohammedjawoad.me/cv/) · [السيرة الذاتية بالعربية](https://mohammedjawoad.me/ar/cv/) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad/) · [GitHub](https://github.com/mohammedjawoad-sketch) · [Email](mailto:mohammedjawoad@gmail.com)
+
+I led SAP Business One implementations from process design through data migration, user acceptance testing and the final go-live decision. I contributed to an SAP S/4HANA manufacturing rollout for four months. I now work as a supply chain consultant on an Oracle Fusion Cloud SCM project in oil and gas.
+
+**محمد جواد | استشاري أنظمة تخطيط موارد المؤسسة (ERP)**
+
+قدتُ تطبيق SAP Business One من تصميم إجراءات العمل إلى ترحيل البيانات واختبارات قبول المستخدمين واتخاذ قرار بدء التشغيل. شاركتُ أربعة أشهر في تطبيق SAP S/4HANA في قطاع التصنيع، وأعمل حالياً بصفة استشاري سلاسل الإمداد ضمن مشروع Oracle Fusion Cloud SCM في قطاع النفط والغاز.
+
+تتناول هذه المجموعة سبعة تطبيقات طوّرتُها وربطتُها بنظام SAP Business One، من تخطيط الإنتاج واعتماد الدفعات إلى التقارير المالية. [استعرض الحالات بالعربية](https://mohammedjawoad.me/ar/field-notes/).
+
+## SAP Business One applications
 
 I designed and built seven applications around **SAP Business One on SAP HANA**. As SAP Business One Lead and Systems Administration Manager, I worked with finance and operations teams to define how transactions should be approved, posted and checked. I also managed the on-premises systems that supported these workflows.
 
