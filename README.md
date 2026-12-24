@@ -12,6 +12,14 @@ I lead ERP implementations across manufacturing, distribution and finance. On SA
 
 تتناول هذه المجموعة سبعة تطبيقات طوّرتُها وربطتُها بنظام SAP Business One، من تخطيط الإنتاج واعتماد الدفعات إلى التقارير المالية. [استعرض الحالات بالعربية](https://mohammedjawoad.me/ar/field-notes/).
 
+## Implementation case studies · دراسات حالة من مشاريع التطبيق
+
+| Project | English | العربية |
+| --- | --- | --- |
+| SAP Business One | [Production planning at a pharmaceutical factory](https://mohammedjawoad.me/field-notes/pharmaceutical-production-planning/) | [تخطيط الإنتاج في مصنع أدوية](https://mohammedjawoad.me/ar/field-notes/pharmaceutical-production-planning/) |
+| SAP HANA | [Validating 54 financial reports across seven companies](https://mohammedjawoad.me/field-notes/group-financial-reporting/) | [مطابقة 54 تقريراً مالياً لسبع شركات](https://mohammedjawoad.me/ar/field-notes/group-financial-reporting/) |
+| SAP Customer Checkout | [From 27 reports to 20 bilingual workspaces](https://mohammedjawoad.me/field-notes/checkout-finance-operations/) | [من 27 تقريراً إلى 20 مساحة عمل باللغتين](https://mohammedjawoad.me/ar/field-notes/checkout-finance-operations/) |
+
 ## SAP Business One applications
 
 I designed and built seven applications around **SAP Business One on SAP HANA**. As SAP Business One Lead and Systems Administration Manager, I worked with finance and operations teams to define how transactions should be approved, posted and checked. I also managed the on-premises systems that supported these workflows.
