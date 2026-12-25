@@ -2,23 +2,17 @@
 
 **Mohammed Jawoad | ERP Consultant**
 
-[Portfolio](https://mohammedjawoad.me/) · [الموقع بالعربية](https://mohammedjawoad.me/ar/) · [English CV](https://mohammedjawoad.me/cv/) · [السيرة الذاتية بالعربية](https://mohammedjawoad.me/ar/cv/) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad/) · [GitHub](https://github.com/mohammedjawoad-sketch) · [Email](mailto:mohammedjawoad@gmail.com)
+[Portfolio](https://mohammedjawoad.me/) · [English CV](https://mohammedjawoad.me/cv/) · [LinkedIn](https://www.linkedin.com/in/mohammedjawoad/) · [GitHub](https://github.com/mohammedjawoad-sketch) · [Email](mailto:mohammedjawoad@gmail.com)
 
 I lead ERP implementations across manufacturing, distribution and finance. On SAP Business One, I led functional and technical teams from process design through migration, acceptance testing and go-live. I contributed four months as a functional consultant on an SAP S/4HANA manufacturing rollout. I now work as a supply chain consultant on an Oracle Fusion Cloud SCM project in oil and gas.
 
-**محمد جواد | استشاري أنظمة تخطيط موارد المؤسسة (ERP)**
+## Implementation case studies
 
-أقود تطبيق أنظمة ERP في التصنيع والتوزيع والمالية. قدتُ الفرق الوظيفية والتقنية في تطبيق SAP Business One من تصميم الإجراءات إلى ترحيل البيانات واختبارات القبول والتشغيل الفعلي. شاركتُ أربعة أشهر بصفة استشاري وظيفي في تطبيق SAP S/4HANA بمصنع عطور، وأعمل حالياً استشاري سلاسل الإمداد ضمن مشروع Oracle Fusion Cloud SCM في قطاع النفط والغاز.
-
-تتناول هذه المجموعة سبعة تطبيقات طوّرتُها وربطتُها بنظام SAP Business One، من تخطيط الإنتاج واعتماد الدفعات إلى التقارير المالية. [استعرض الحالات بالعربية](https://mohammedjawoad.me/ar/field-notes/).
-
-## Implementation case studies · دراسات حالة من مشاريع التطبيق
-
-| Project | English | العربية |
-| --- | --- | --- |
-| SAP Business One | [Production planning at a pharmaceutical factory](https://mohammedjawoad.me/field-notes/pharmaceutical-production-planning/) | [تخطيط الإنتاج في مصنع أدوية](https://mohammedjawoad.me/ar/field-notes/pharmaceutical-production-planning/) |
-| SAP HANA | [Validating 54 financial reports across seven companies](https://mohammedjawoad.me/field-notes/group-financial-reporting/) | [مطابقة 54 تقريراً مالياً لسبع شركات](https://mohammedjawoad.me/ar/field-notes/group-financial-reporting/) |
-| SAP Customer Checkout | [From 27 reports to 20 bilingual workspaces](https://mohammedjawoad.me/field-notes/checkout-finance-operations/) | [من 27 تقريراً إلى 20 مساحة عمل باللغتين](https://mohammedjawoad.me/ar/field-notes/checkout-finance-operations/) |
+| Platform | Case study |
+| --- | --- |
+| SAP Business One | [Production planning at a pharmaceutical factory](https://mohammedjawoad.me/field-notes/pharmaceutical-production-planning/) |
+| SAP HANA | [Validating 54 financial reports across seven companies](https://mohammedjawoad.me/field-notes/group-financial-reporting/) |
+| SAP Customer Checkout | [From 27 reports to 20 bilingual workspaces](https://mohammedjawoad.me/field-notes/checkout-finance-operations/) |
 
 ## SAP Business One applications
 
@@ -52,7 +46,6 @@ For a quick review, start with [month-end reporting](#group-finance-manager-port
 
 Finance needed to review multiple companies in two currencies and verify the figures against approved statements. I added navigation from reported totals to source records and reviewed company and group aging. I built an Arabic-first portal so the group finance manager could review trial balances, statements of financial position, income statements and daily sales across seven companies in IQD and USD.
 
-
 ![Seven SAP Business One companies, SAP HANA, a consolidation API and the finance manager portal](diagrams/group-finance-manager-portal.svg)
 
 **Results**
@@ -69,7 +62,6 @@ Finance needed to review multiple companies in two currencies and verify the fig
 **For** the passenger transport cashier operations and finance teams
 
 I supported cashier operations using SAP Customer Checkout Manager and POS terminals integrated with SAP Business One. I brought checkout and ERP data together so finance and operations could review sales in Arabic or English.
-
 
 ![SAP Business One and Customer Checkout, Service Layer and B1if, PostgreSQL and 20 role-based workspaces](diagrams/operations-finance-monitoring.svg)
 
@@ -88,7 +80,6 @@ I supported cashier operations using SAP Customer Checkout Manager and POS termi
 
 I replaced the paper approval process with a mobile workflow. The finance team submits payment requests against open SAP AP invoices, and the finance manager approves or rejects them on mobile, with push notifications. Staff can install the web app on their phones.
 
-
 ![Open AP invoices in SAP, a payment request, approval on mobile and the SAP outgoing payment](diagrams/ap-payment-approval-portal.svg)
 
 **Results**
@@ -105,7 +96,6 @@ I replaced the paper approval process with a mobile workflow. The finance team s
 **For** the rental accounting and fleet teams
 
 I integrated a fleet accounting portal with SAP Business One through the Service Layer. Accountants could validate drafts and post payments and journal entries. I also investigated a receipt spanning multiple issuing branches. The portal rejected that combination, so I referred the settlement route to Finance and kept the external payment reference central to the review.
-
 
 ![The finance team, a validated draft, SAP Service Layer and the posted journal entries and payments](diagrams/finance-posting-portal.svg)
 
@@ -148,7 +138,6 @@ I built a portal that lets sales staff filter SAP Business One transactions and 
 **For** the pharmaceutical company
 
 I built an Arabic-first workspace for planning, batch tracing, inventory and approvals. A shortage view showed the plans reserving stock, the warehouse and expected purchase dates.
-
 
 ![Planning and production, batch tracing and inventory, finance and approvals, and smart notifications](diagrams/smart-enterprise-workspace.svg)
 
