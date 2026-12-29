@@ -1,13 +1,35 @@
-# Payment acceptance
+# Supplier payment approval
 
-Amounts in thousands of IQD.
+SAP Business One · Outgoing payments
 
-| Invoice | Open | Approved allocation | Deliberately incorrect allocation | Expected open after correct posting |
-|---|---:|---:|---:|---:|
-| DEMO-1 | 700 | 700 | 500 | 0 |
-| DEMO-2 | 500 | 300 | 500 | 200 |
-| Total | 1,200 | 1,000 | 1,000 | 200 |
+The right payment total can settle the wrong invoice.
 
-Both totals pass. Check the partner, currency, invoice key and approved rows separately. Repeat with an intervening payment and a lost response. Reverse the correct payment with no intervening transactions. Expect 700 and 500 open again. Verify the reversal reference.
+## Functional requirement
 
-Synthetic test proposal. Execution is pending.
+Verify approval at invoice level and prevent repeat submission.
+
+## My role in this exercise
+
+I would take the approved invoice list to the payment run and compare each proposed application by supplier, invoice and currency.
+
+## Proposed approach
+
+Retain approved amounts by invoice key. Refresh open items before posting and hold an uncertain result for reconciliation.
+
+![Illustrative check from Approved split to Open invoices to Payment check](../diagrams/ap-payment-approval-portal.svg)
+
+## Acceptance test
+
+With invoices of 700 and 500, apply 700 and 300. Only the second invoice should remain open for 200. An equal split leaves the first open instead.
+
+## When the check fails
+
+If a credit was applied after approval, stop and recalculate the proposed allocation. Obtain any required reapproval. If the payment result is uncertain, check the posting and settlement reference before allowing a retry.
+
+## Business value
+
+Make an allocation error visible before cash settlement.
+
+[All cases](../README.md)
+
+Independent professional portfolio. SAP, SAP Business One, SAP S/4HANA, SAP HANA and SAP Customer Checkout are trademarks or registered trademarks of SAP SE or its affiliates in Germany and other countries. Oracle, Java, MySQL, and NetSuite are registered trademarks of Oracle and/or its affiliates. Other names may be trademarks of their respective owners. No vendor or customer endorsement is implied.
